@@ -50,9 +50,8 @@ AI-powered healthcare monitoring with **real Model Context Protocol (MCP)** and 
 
 ```bash
 # Clone repository
-git clone https://github.com/vaibhav-krishna23/symptom-tracker.git
-cd symptom-tracker/symptom_tracker_project
-
+git clone https://github.com/vidhya-18/Symptom-Tracker-and-Appointment-Scheduling.git
+cd Symptom-Tracker-and-Appointment-Scheduling
 # Create virtual environment
 python -m venv venv
 venv\Scripts\activate  # Windows
@@ -193,9 +192,7 @@ This is a healthcare application. Please ensure all contributions maintain:
 - Medical accuracy and reliability
 - Compliance with healthcare regulations
 
-## 📄 License
 
-Developed by Value Health AI Inc.
 
 ## 🆘 Support
 
